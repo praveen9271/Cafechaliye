@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,700&family=Playfair+Display:wght@500;600;700;800;900&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+<meta
+name="description"
+content="Cafe Chaliye is a cozy local cafe with crafted coffee, tea, cold coffee, mocktails, pizza, burgers, sandwiches, desserts, and friendly ambience."
+/>
+<meta name="theme-color" content="#120804" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://cafechaliye.com/" />
+<script>
+(() => {
+try {
+const saved = localStorage.getItem("cafe-chaliye-theme");
+const prefersLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+document.documentElement.dataset.theme = saved || (prefersLight ? "light" : "dark");
+} catch {
+document.documentElement.dataset.theme = "dark";
+}
+})();
+</script>
+<meta property="og:type" content="website" />
+<meta property="og:title" content="Cafe Chaliye | Cozy Local Cafe" />
+<meta
+property="og:description"
+content="Where Every Sip Feels Like Home. Explore the menu and enjoy a warm local cafe experience."
+/>
+<meta
+property="og:image"
+content="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=1200&q=85"
+/>
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Cafe Chaliye | Cozy Local Cafe" />
+<meta
+name="twitter:description"
+content="Crafted coffee, comfort food, cozy ambience, and table reservations at Cafe Chaliye."
+/>
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "CafeOrCoffeeShop",
+"name": "Cafe Chaliye",
+"description": "Cozy local cafe serving coffee, tea, cold coffee, mocktails, pizza, burgers, sandwiches, and desserts.",
+"telephone": "+91 98765 43210",
+"email": "hello@cafechaliye.com",
+"address": {
+"@type": "PostalAddress",
+"streetAddress": "12 Roastery Lane",
+"addressLocality": "Bengaluru",
+"addressRegion": "Karnataka",
+"addressCountry": "IN"
+},
+"servesCuisine": ["Coffee", "Cafe", "Desserts", "Pizza", "Burgers"],
+"priceRange": "Rs. 149 - Rs. 449",
+"openingHours": ["Mo-Fr 08:00-23:00", "Sa-Su 08:00-24:00"]
+}
+</script>
+<title>Cafe Chaliye | Cozy Local Cafe</title>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
